@@ -1,0 +1,51 @@
+/* PetHaven colours: teal + warm white */
+:root {
+  --ph-main: #0f766e;
+  --ph-dark: #0b4f4a;
+  --ph-soft: #e6f2f1;
+  --ph-page: #f8faf9;
+}
+
+body { background: var(--ph-page); color: #1f2937; }
+a { color: var(--ph-main); }
+
+.ph-navbar { background: var(--ph-dark); }
+.ph-navbar .nav-link.active { color: #fff; font-weight: 600; }
+.ph-logo { filter: brightness(0) invert(1); vertical-align: -5px; }
+
+.ph-btn { background: var(--ph-main); color: #fff; border: none; }
+.ph-btn:hover, .ph-btn:focus { background: var(--ph-dark); color: #fff; }
+
+.ph-hero { background: linear-gradient(135deg, var(--ph-dark), var(--ph-main)); color: #fff; }
+.ph-hero-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ph-hero-photos img { width: 100%; height: 170px; object-fit: cover; border-radius: 16px; border: 3px solid rgba(255,255,255,.3); }
+
+.ph-stat { background: #fff; border-radius: 14px; padding: 16px 8px; border: 1px solid #e5e7eb; }
+.ph-stat h3 { color: var(--ph-main); margin: 0; font-weight: 700; }
+.ph-stat span { color: #6b7280; font-size: 14px; }
+
+.ph-card { border: 1px solid #e5e7eb; border-radius: 14px; overflow: hidden; transition: transform .15s, box-shadow .15s; }
+.ph-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0,0,0,.08); }
+.ph-card-img { height: 200px; object-fit: cover; }
+
+.ph-detail-img { width: 100%; max-height: 420px; object-fit: cover; }
+
+.ph-box { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 18px; }
+.ph-step { background: var(--ph-soft); border-radius: 14px; padding: 16px; height: 100%; }
+.ph-step p { margin: 4px 0 0; font-size: 14px; }
+.ph-filters { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; padding: 10px; margin-left: 0; margin-right: 0; }
+
+.ph-form-box { max-width: 420px; background: #fff; border: 1px solid #e5e7eb; border-radius: 16px; padding: 24px; }
+.ph-hint { background: var(--ph-soft); border-radius: 10px; padding: 10px 14px; font-size: 13px; }
+
+.ph-thumb { width: 72px; height: 72px; object-fit: cover; border-radius: 12px; }
+
+.ph-pills .nav-link { color: var(--ph-dark); }
+.ph-pills .nav-link.active { background: var(--ph-main); }
+
+.ph-footer { background: var(--ph-dark); color: rgba(255,255,255,.8); font-size: 14px; }
+
+@media (max-width: 576px) {
+  .ph-hero-photos img { height: 120px; }
+  .ph-form-box { padding: 18px; }
+}
